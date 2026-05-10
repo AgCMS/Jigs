@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Jigyasa 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #F4A7B9;
+    --rose-deep: #E8789A;
+    --rose-light: #FDE8EF;
+    --gold: #D4A853;
+    --gold-light: #F9EFD4;
+    --cream: #FFF9F4;
+    --blush: #FCEEF5;
+    --lavender: #EED9F5;
+    --peach: #FFE8D6;
+    --green: #B5D9C0;
+    --text-dark: #3A2A35;
+    --text-mid: #7A5A6A;
+    --text-soft: #A07890;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='18'%3E🌸%3C/text%3E%3C/svg%3E") 12 12, auto;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #FFF0F7 0%, #FFF9F4 40%, #F5F0FF 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+  }
+
+  .hero-bg-petals {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  .bg-petal {
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.15;
+    animation: floatSlow linear infinite;
+  }
+
+  @keyframes floatSlow {
+    0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.15; }
+    90% { opacity: 0.15; }
+    100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; }
+  }
+
+  .hero-badge {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--rose-deep);
+    background: var(--rose-light);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    margin-bottom: 1.5rem;
+    animation: fadeDown 0.8s ease both;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 700;
+    color: var(--text-dark);
+    text-align: center;
+    line-height: 1.1;
+    animation: fadeDown 0.8s 0.2s ease both;
+  }
+
+  .hero-title .accent {
+    color: var(--rose-deep);
+    font-style: italic;
+  }
+
+  .hero-name {
+    font-family: 'Baloo 2', cursive;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-style: bold;
+    font-weight: 400;
+    background: linear-gradient(135deg, #E8789A, #D4A853, #C96CA0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-align: center;
+    margin-top: 0.3rem;
+    animation: fadeDown 0.8s 0.4s ease both;
+  }
+
+  .hero-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--text-soft);
+    letter-spacing: 0.15em;
+    margin: 1.2rem 0 2rem;
+    animation: fadeDown 0.8s 0.6s ease both;
+  }
+
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-style: italic;
+    color: var(--text-mid);
+    text-align: center;
+    max-width: 520px;
+    line-height: 1.7;
+    animation: fadeDown 0.8s 0.8s ease both;
+    margin-bottom: 2.5rem;
+  }
+
+  .scroll-hint {
+    animation: bounce 2s infinite, fadeDown 0.8s 1.4s ease both;
+    color: var(--text-soft);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .scroll-hint::after {
+    content: "↓";
+    font-size: 1.2rem;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(6px); }
+  }
+
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== PHOTO SECTION ===== */
+  .photo-section {
+    padding: 5rem 2rem;
+    background: var(--blush);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--rose-deep);
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    color: var(--text-dark);
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+
+  .photo-frame-wrapper {
+    position: relative;
+    display: inline-block;
+  }
+
+.photo-frame {
+  width: min(340px, 80vw);
+  height: min(420px, 90vw);
+  border-radius: 200px 200px 180px 180px;
+  background: linear-gradient(135deg, #FFF0F7, #F5F0FF);
+  border: 3px dashed var(--rose);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-frame:hover {
+  transform: scale(1.03);
+}
+
+.memory-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-frame-deco {
+  position: absolute;
+  font-size: 26px;
+  z-index: 2;
+  animation: floaty 3s ease-in-out infinite;
+}
+
+@keyframes floaty {
+  0%,100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+  .photo-frame-icon {
+    font-size: 3rem;
+    animation: pulse 2s infinite;
+  }
+
+  .photo-frame-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--text-soft);
+    text-align: center;
+    padding: 0 2rem;
+  }
+
+  .photo-frame-sub {
+    font-size: 0.75rem;
+    color: var(--rose-deep);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+
+
+
+  .upload-btn {
+    margin-top: 1.5rem;
+    padding: 0.7rem 2rem;
+    background: var(--rose-deep);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .upload-btn:hover {
+    background: #d4668a;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(232, 120, 154, 0.35);
+  }
+
+  /* ===== FEATURES SECTION ===== */
+  .features-section {
+    padding: 5rem 2rem;
+    background: var(--cream);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    width: 100%;
+    margin-top: 3rem;
+  }
+
+  .feature-card {
+    border-radius: 24px;
+    padding: 2.5rem 2rem;
+    cursor: pointer;
+    transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border: 1.5px solid transparent;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .feature-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+  }
+
+  .feature-card:active { transform: scale(0.97); }
+
+  .card-flowers { background: linear-gradient(135deg, #FFF0F7, #FFE8F3); border-color: #F4C5D8; }
+  .card-messages { background: linear-gradient(135deg, #FFF9E6, #FFF3D0); border-color: #F5D88A; }
+  .card-bubbles { background: linear-gradient(135deg, #E8F5FF, #D4EDFF); border-color: #90CCF4; }
+  .card-fashion { background: linear-gradient(135deg, #F3E8FF, #EAD4FF); border-color: #C9A0E8; }
+  .card-love { background: linear-gradient(135deg, #FFE8E8, #FFCDD2); border-color: #F4A0A0; }
+
+  .card-emoji {
+    font-size: 3.5rem;
+    display: block;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+  }
+
+  .feature-card:hover .card-emoji { transform: scale(1.2) rotate(5deg); }
+
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .card-desc {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--text-mid);
+    line-height: 1.6;
+  }
+
+  .card-cta {
+    display: inline-block;
+    margin-top: 1.2rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    transition: all 0.3s;
+  }
+
+  .card-flowers .card-cta { background: #F4C5D8; color: #8C3A5A; }
+  .card-messages .card-cta { background: #F5D88A; color: #7A5500; }
+  .card-bubbles .card-cta { background: #90CCF4; color: #1A4D7A; }
+  .card-fashion .card-cta { background: #C9A0E8; color: #4A1A7A; }
+  .card-love .card-cta { background: #F4A0A0; color: #7A1A1A; }
+
+  /* ===== MODALS ===== */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(50, 20, 40, 0.6);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: white;
+    border-radius: 32px;
+    padding: 3rem 2.5rem;
+    max-width: 520px;
+    width: 100%;
+    position: relative;
+    animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  @keyframes popIn {
+    from { opacity: 0; transform: scale(0.8) translateY(30px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.5rem;
+    background: var(--rose-light);
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    color: var(--rose-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+  }
+
+  .modal-close:hover { background: var(--rose-deep); color: white; transform: rotate(90deg); }
+
+  .modal-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  /* ===== FLOWERS MODAL ===== */
+  #flowers-canvas {
+    width: 100%;
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #FFF0F7, #FFF5EE);
+    margin-bottom: 1.5rem;
+  }
+
+  .flower-emoji {
+    position: absolute;
+    font-size: 2rem;
+    animation: flowerBloom 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    cursor: default;
+    transition: transform 0.2s;
+    user-select: none;
+  }
+
+  .flower-emoji:hover { transform: scale(1.3) rotate(15deg) !important; }
+
+  @keyframes flowerBloom {
+    from { transform: scale(0) rotate(-30deg); opacity: 0; }
+    to { transform: scale(1) rotate(0deg); opacity: 1; }
+  }
+
+  .bouquet-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--text-mid);
+    text-align: center;
+    line-height: 1.8;
+    padding: 0 1rem;
+  }
+
+  /* ===== MESSAGES MODAL ===== */
+  .message-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .message-card {
+    padding: 1.5rem;
+    border-radius: 18px;
+    animation: slideIn 0.4s ease both;
+  }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(-20px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  .message-card:nth-child(1) { background: #FFF9E6; animation-delay: 0.1s; }
+  .message-card:nth-child(2) { background: #FFF0F7; animation-delay: 0.2s; }
+  .message-card:nth-child(3) { background: #F0F7FF; animation-delay: 0.3s; }
+  .message-card:nth-child(4) { background: #F5F0FF; animation-delay: 0.4s; }
+
+  .message-card p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-dark);
+  }
+
+  .message-card .msg-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+
+  /* ===== BUBBLES MODAL ===== */
+  #bubbles-arena {
+    width: 100%;
+    height: 300px;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #E0F4FF, #F0E6FF);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+  }
+
+  .bubble {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.9), rgba(200,230,255,0.3));
+    border: 1.5px solid rgba(150,200,255,0.5);
+    animation: bubbleRise linear both;
+    cursor: pointer;
+    transition: transform 0.1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9em;
+  }
+
+  .bubble:hover { transform: scale(1.1); }
+
+  @keyframes bubbleRise {
+    0% { bottom: -60px; opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { bottom: 110%; opacity: 0; }
+  }
+
+  .bubble-pop {
+    animation: popBubble 0.3s ease forwards !important;
+  }
+
+  @keyframes popBubble {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.5); opacity: 0.5; }
+    100% { transform: scale(0); opacity: 0; }
+  }
+
+  .bubble-text {
+    font-size: 0.65rem;
+    color: var(--text-mid);
+    text-align: center;
+    padding: 4px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  .bath-message {
+    background: linear-gradient(135deg, #E0F4FF, #F0E6FF);
+    border-radius: 18px;
+    padding: 1.2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    text-align: center;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+
+  /* ===== FASHION MODAL ===== */
+  .fashion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .fashion-item {
+    background: linear-gradient(135deg, #F9F0FF, #FFF0F7);
+    border-radius: 18px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border: 1.5px solid #E8D4F5;
+    transition: transform 0.3s ease;
+  }
+
+  .fashion-item:hover { transform: scale(1.03); }
+
+  .fashion-icon { font-size: 2.5rem; display: block; margin-bottom: 0.5rem; }
+
+  .fashion-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-mid);
+  }
+
+  .fashion-wish {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    text-align: center;
+    color: var(--text-mid);
+    line-height: 1.7;
+    padding: 1rem;
+    background: #FBF5FF;
+    border-radius: 16px;
+  }
+
+  /* ===== LOVE MODAL ===== */
+  .love-messages { display: flex; flex-direction: column; gap: 0.8rem; }
+
+  .love-msg {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 1.2rem;
+    border-radius: 16px;
+    animation: heartBeat 0.5s ease both;
+  }
+
+  @keyframes heartBeat {
+    0% { transform: scale(0.9); opacity: 0; }
+    60% { transform: scale(1.02); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  .love-msg:nth-child(odd) { background: #FFF0F7; animation-delay: calc(var(--i) * 0.1s); }
+  .love-msg:nth-child(even) { background: #FFF5E8; animation-delay: calc(var(--i) * 0.1s); }
+
+  .love-msg-icon { font-size: 1.5rem; flex-shrink: 0; }
+
+  .love-msg-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--text-dark);
+  }
+
+  /* ===== CONFETTI ===== */
+  .confetti-piece {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    animation: confettiFall linear forwards;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  @keyframes confettiFall {
+    0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+  }
+
+  /* ===== FOOTER / CLOSING ===== */
+  .closing {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, #3A2A35, #5A3A55);
+    text-align: center;
+    color: white;
+  }
+
+  .closing-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-style: italic;
+    color: var(--rose);
+    margin-bottom: 1.5rem;
+  }
+
+  .closing-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    line-height: 1.9;
+    color: rgba(255,255,255,0.8);
+    max-width: 560px;
+    margin: 0 auto 2rem;
+  }
+
+  .closing-hearts {
+    font-size: 2rem;
+    letter-spacing: 0.5rem;
+    animation: pulse 2s infinite;
+  }
+
+  /* ===== FLOATING ELEMENTS ===== */
+  .floating-sticker {
+    position: fixed;
+    font-size: 1.8rem;
+    pointer-events: none;
+    z-index: 500;
+    animation: floatAround linear infinite;
+    opacity: 0.7;
+  }
+
+  @keyframes floatAround {
+    0% { transform: translateY(0) rotate(0deg); }
+    33% { transform: translateY(-15px) rotate(10deg); }
+    66% { transform: translateY(8px) rotate(-5deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 600px) {
+    .features-grid { grid-template-columns: 1fr 1fr; }
+    .fashion-grid { grid-template-columns: 1fr 1fr; }
+    .modal { padding: 2rem 1.5rem; }
+  }
+
+  @media (max-width: 420px) {
+    .features-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== SCROLL ANIMATIONS ===== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-petals" id="bgPetals"></div>
+
+  <div class="hero-badge">✨ 11th May · A Very Special Day ✨</div>
+  <h1 class="hero-title">Happy <span class="accent">Birthday</span></h1>
+  <div class="hero-name">Jigyasa (Jiggu) 🌸</div>
+  <p class="hero-date">MAY 11 · YOUR MOST BEAUTIFUL DAY YET</p>
+  <p class="hero-tagline">"To the softest soul, the most beautiful heart — today the whole universe celebrates YOU."</p>
+  <div class="scroll-hint">explore your gifts below</div>
+</section>
+
+<!-- PHOTO SECTION -->
+<section class="photo-section">
+  <div class="section-label">📸 Our Favourite Memory</div>
+  <h2 class="section-title reveal">A Picture Worth a Thousand Smiles</h2>
+
+  <div class="photo-frame-wrapper reveal">
+    
+    <div class="photo-frame">
+
+      <!-- Decorative Elements -->
+      <div class="photo-frame-deco" style="top:10%; left:8%">🌸</div>
+      <div class="photo-frame-deco" style="top:5%; right:10%">🌷</div>
+      <div class="photo-frame-deco" style="bottom:15%; left:6%">🌺</div>
+      <div class="photo-frame-deco" style="bottom:10%; right:8%">💐</div>
+
+      <!-- Static Image -->
+      <img src="images/jiggu.jpeg" alt="Our Memory" class="memory-photo">
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features-section">
+  <div class="section-label">🎀 Your Birthday Surprises</div>
+  <h2 class="section-title reveal">Tap Each Gift for Jiggu</h2>
+
+  <div class="features-grid">
+    <div class="feature-card card-flowers reveal" onclick="openModal('flowers')">
+      <span class="card-emoji">💐</span>
+      <div class="card-title">A Bouquet for You</div>
+      <p class="card-desc">Because you deserve every flower that ever bloomed</p>
+      <span class="card-cta">Open Bouquet →</span>
+    </div>
+
+    <div class="feature-card card-messages reveal" onclick="openModal('messages')">
+      <span class="card-emoji">💌</span>
+      <div class="card-title">Cheerful Messages</div>
+      <p class="card-desc">Words written from the heart, only for you</p>
+      <span class="card-cta">Read Messages →</span>
+    </div>
+
+    <div class="feature-card card-bubbles reveal" onclick="openModal('bubbles')">
+      <span class="card-emoji">🛁</span>
+      <div class="card-title">Bubble Bath Time!</div>
+      <p class="card-desc">A luxurious shower of bubbles — just for Jiggu 😄</p>
+      <span class="card-cta">Jump In →</span>
+    </div>
+
+    <div class="feature-card card-love reveal" style="grid-column: span 1;" onclick="openModal('love')">
+      <span class="card-emoji">🤍</span>
+      <div class="card-title">From Your Family</div>
+      <p class="card-desc">The softest words, from the people who love you most</p>
+      <span class="card-cta">Feel the Love →</span>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="closing-title reveal">You Are Truly One of a Kind</div>
+  <p class="closing-text reveal">
+    Jiggu, your gentleness is your superpower. Your soft nature, your love for beauty, your warm heart — everything about you makes the world a more lovely place. Today is all about YOU.
+    <br><br>
+    May this birthday bring you everything as beautiful as you are. 🌸
+  </p>
+  <div class="closing-hearts">💗 💕 🌸 💕 💗</div>
+</section>
+
+<!-- ===== MODALS ===== -->
+
+<!-- FLOWERS MODAL -->
+<div class="modal-overlay" id="modal-flowers">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('flowers')">✕</button>
+    <h3 class="modal-title">💐 Your Bouquet, Jiggu</h3>
+    <div id="flowers-canvas"></div>
+    <p class="bouquet-message" id="bouquet-msg">
+      "Just like flowers bloom in their own perfect time, you too have blossomed into the most beautiful soul. This bouquet is yours — every petal carries a wish for your happiness. 🌸🌷🌺"
+    </p>
+    <div style="text-align:center; margin-top:1.5rem;">
+      <button class="upload-btn" onclick="addMoreFlowers()" style="background: #E8789A;">🌸 Add More Flowers!</button>
+    </div>
+  </div>
+</div>
+
+<!-- MESSAGES MODAL -->
+<div class="modal-overlay" id="modal-messages">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('messages')">✕</button>
+    <h3 class="modal-title">💌 Messages for You</h3>
+    <div class="message-cards">
+      <div class="message-card">
+        <span class="msg-icon">🌟</span>
+        <p>"Jiggu, your softness is not a weakness — it is your greatest gift to this world. People like you make the world infinitely kinder."</p>
+      </div>
+      <div class="message-card">
+        <span class="msg-icon">🌸</span>
+        <p>"You have this incredible ability to make everyone around you feel seen and loved. That is rare. That is YOU."</p>
+      </div>
+      <div class="message-card">
+        <span class="msg-icon">✨</span>
+        <p>"On your birthday, remember: every beautiful thing you see — the flowers, the sunsets, the sparkle — they remind us of you."</p>
+      </div>
+      <div class="message-card">
+        <span class="msg-icon">🦋</span>
+        <p>"This year, may you get everything you dreamed of, deserve every luxury you love, and know — deeply — how irreplaceable you are."</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BUBBLES MODAL -->
+<div class="modal-overlay" id="modal-bubbles">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('bubbles')">✕</button>
+    <h3 class="modal-title">🛁 Bath Time, Jiggu! 😄</h3>
+    <div id="bubbles-arena">
+      <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); text-align:center; pointer-events:none; opacity:0.6;">
+        <p style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1rem; color:#5A7A9A;">Pop the bubbles! 🫧</p>
+      </div>
+    </div>
+    <div class="bath-message">
+      "Okay Jiggu, no more skipping baths! 😂 Here is a luxurious bubble shower just for you. You deserve a full spa day — rose water, essential oils, the works. Today, treat yourself like the queen you are! 🫧✨🛁"
+    </div>
+  </div>
+</div>
+
+
+
+<!-- LOVE MODAL -->
+<div class="modal-overlay" id="modal-love">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('love')">✕</button>
+    <h3 class="modal-title">🤍 From Those Who Love You</h3>
+    <div class="love-messages">
+      <div class="love-msg" style="--i:1">
+        <span class="love-msg-icon">🌺</span>
+        <p class="love-msg-text">"Jiggu, you are the gentlest person I know. Your heart carries so much love and warmth — never change that, ever."</p>
+      </div>
+      <div class="love-msg" style="--i:2">
+        <span class="love-msg-icon">⭐</span>
+        <p class="love-msg-text">"You light up every room without even trying. That is your magic, and it is absolutely priceless."</p>
+      </div>
+      <div class="love-msg" style="--i:3">
+        <span class="love-msg-icon">🌸</span>
+        <p class="love-msg-text">"Watching you grow has been one of life's most beautiful gifts. Happy birthday, my darling sister — I am so proud of you."</p>
+      </div>
+      <div class="love-msg" style="--i:4">
+        <span class="love-msg-icon">💕</span>
+        <p class="love-msg-text">"You deserve all the flowers, all the love, all the luxury, and all the happiness this world has to offer. Today and always."</p>
+      </div>
+      <div class="love-msg" style="--i:5">
+        <span class="love-msg-icon">🦋</span>
+        <p class="love-msg-text">"The world is better, softer, and more beautiful because you are in it. Happy Birthday, Jiggu. 🌸"</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===== BACKGROUND PETALS =====
+const bgPetals = document.getElementById('bgPetals');
+const petalEmojis = ['🌸', '🌷', '🌺', '🌻', '🌹', '💐', '🌼', '✨', '💫'];
+
+function spawnBgPetal() {
+  const p = document.createElement('div');
+  p.className = 'bg-petal';
+  p.textContent = petalEmojis[Math.floor(Math.random() * petalEmojis.length)];
+  p.style.left = Math.random() * 100 + 'vw';
+  p.style.fontSize = (1.5 + Math.random() * 2.5) + 'rem';
+  p.style.animationDuration = (8 + Math.random() * 12) + 's';
+  p.style.animationDelay = (Math.random() * 5) + 's';
+  bgPetals.appendChild(p);
+  setTimeout(() => p.remove(), 22000);
+}
+
+for (let i = 0; i < 12; i++) setTimeout(spawnBgPetal, i * 500);
+setInterval(spawnBgPetal, 1800);
+
+// ===== SCROLL REVEAL =====
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => observer.observe(r));
+
+// ===== MODALS =====
+function openModal(id) {
+  document.getElementById('modal-' + id).classList.add('active');
+  document.body.style.overflow = 'hidden';
+  if (id === 'flowers') initFlowers();
+  if (id === 'bubbles') initBubbles();
+  launchConfetti();
+}
+
+function closeModal(id) {
+  document.getElementById('modal-' + id).classList.remove('active');
+  document.body.style.overflow = '';
+  if (id === 'bubbles') stopBubbles();
+}
+
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  overlay.addEventListener('click', e => {
+    if (e.target === overlay) {
+      const id = overlay.id.replace('modal-', '');
+      closeModal(id);
+    }
+  });
+});
+
+// ===== FLOWERS =====
+const flowerTypes = ['🌸', '🌷', '🌺', '🌹', '💐', '🌻', '🌼', '🌸', '🌷', '🪷'];
+let flowerInterval;
+
+function initFlowers() {
+  const canvas = document.getElementById('flowers-canvas');
+  canvas.innerHTML = '';
+  // Start with a bouquet
+  for (let i = 0; i < 20; i++) {
+    setTimeout(() => placeFlower(canvas), i * 100);
+  }
+}
+
+function placeFlower(canvas) {
+  const f = document.createElement('div');
+  f.className = 'flower-emoji';
+  f.textContent = flowerTypes[Math.floor(Math.random() * flowerTypes.length)];
+  const size = 1.5 + Math.random() * 2;
+  f.style.fontSize = size + 'rem';
+  f.style.left = (5 + Math.random() * 85) + '%';
+  f.style.top = (5 + Math.random() * 85) + '%';
+  f.style.animationDelay = Math.random() * 0.3 + 's';
+  f.style.zIndex = Math.floor(size);
+  canvas.appendChild(f);
+}
+
+function addMoreFlowers() {
+  const canvas = document.getElementById('flowers-canvas');
+  for (let i = 0; i < 10; i++) {
+    setTimeout(() => placeFlower(canvas), i * 80);
+  }
+  launchConfetti();
+}
+
+// ===== BUBBLES =====
+let bubbleInterval;
+const bathWords = ['🫧', '✨', '🌸', '💆', '🛁', '💫', '🌺', '🌸'];
+
+function initBubbles() {
+  const arena = document.getElementById('bubbles-arena');
+  arena.querySelectorAll('.bubble').forEach(b => b.remove());
+
+  bubbleInterval = setInterval(() => {
+    const b = document.createElement('div');
+    b.className = 'bubble';
+    const size = 35 + Math.random() * 55;
+    b.style.width = size + 'px';
+    b.style.height = size + 'px';
+    b.style.left = (5 + Math.random() * 85) + '%';
+    b.style.animationDuration = (4 + Math.random() * 5) + 's';
+    b.style.animationDelay = (Math.random() * 0.5) + 's';
+    b.innerHTML = `<span class="bubble-text">${bathWords[Math.floor(Math.random() * bathWords.length)]}</span>`;
+    b.addEventListener('click', () => {
+      b.classList.add('bubble-pop');
+      setTimeout(() => b.remove(), 300);
+    });
+    arena.appendChild(b);
+    setTimeout(() => b.remove(), 10000);
+  }, 500);
+}
+
+function stopBubbles() {
+  clearInterval(bubbleInterval);
+}
+
+// ===== CONFETTI =====
+function launchConfetti() {
+  const colors = ['#F4A7B9', '#D4A853', '#C9A0E8', '#90CCF4', '#F4C5D8', '#F5D88A'];
+  for (let i = 0; i < 60; i++) {
+    setTimeout(() => {
+      const c = document.createElement('div');
+      c.className = 'confetti-piece';
+      c.style.left = Math.random() * 100 + 'vw';
+      c.style.top = '-20px';
+      c.style.background = colors[Math.floor(Math.random() * colors.length)];
+      c.style.width = (6 + Math.random() * 10) + 'px';
+      c.style.height = (6 + Math.random() * 10) + 'px';
+      c.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+      c.style.animationDuration = (2 + Math.random() * 3) + 's';
+      c.style.animationDelay = Math.random() * 0.5 + 's';
+      document.body.appendChild(c);
+      setTimeout(() => c.remove(), 4000);
+    }, i * 30);
+  }
+}
+
+// ===== PHOTO UPLOAD =====
+document.getElementById('photoInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(ev) {
+    const frame = document.getElementById('photoFrame');
+    frame.innerHTML = `<img src="${ev.target.result}" style="width:100%; height:100%; object-fit:cover; border-radius:inherit;" alt="Our photo together">`;
+  };
+  reader.readAsDataURL(file);
+});
+
+// Launch confetti on load
+setTimeout(launchConfetti, 800);
+</script>
+</body>
+</html>
